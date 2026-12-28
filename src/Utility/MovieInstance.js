@@ -1,7 +1,7 @@
+import axios from "axios";
 
-import axios from 'axios'
 const MovieInstance = axios.create({
-  baseURL: "https://api.themoviedb.org/3"
+  baseURL: "/api"
 });
 
-export  {MovieInstance}
+export { MovieInstance };
